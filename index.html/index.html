@@ -1,15 +1,22 @@
 <html>
-  <head>
-    <title>Google </title>
-    <link rel="stylesheet"href="<style.css">
-  </head>
-  <body>
-    <div id="main">
-      <img src="g.png" width="300" height="200" alt="Google">
-      <div id="search"></div>
-      <input id= "inputbox"type="text" placeholder="Type something">
-      <button id="btn" onclick="search()">Search</button>
-      </div>
-      <script src="script.js"></script>"
-  </body>
+    <head>
+        <title>Counter</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+
+        <div>
+            <h1 id="result">Count: 0</h1>
+            <button onclick="increment()">Click it</button>
+        </div>
+        <script>
+            result = document.getElementById('result');
+            let count = 0;
+            function increment() {
+                count++;
+                result.innerHTML = 'Count: ' + count;
+            }
+        </script>
+    </body>
 </html>
